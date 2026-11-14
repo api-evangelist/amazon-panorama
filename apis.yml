@@ -32,7 +32,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-panorama.png
 tags:
@@ -236,6 +236,16 @@ common:
     title: Openapi Application Instance Health Status
   - type: Integrations
     url: https://aws.amazon.com/marketplace/
+  - type: UsageTerms
+    url: terms/amazon-panorama-terms-of-service.yml
+  - type: DataProcessing
+    url: privacy/amazon-panorama-privacy-policy.yml
+  - type: Attestations
+    url: compliance/amazon-panorama-compliance.yml
+  - type: Eligibility
+    url: eligibility/amazon-panorama-eligibility.yml
+  - type: AIPreferences
+    url: ai-preferences/amazon-panorama-ai-preferences.yml
 integrations:
   - name: Sign in
   - name: Agent Mode
